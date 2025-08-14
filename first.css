@@ -1,0 +1,133 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+#header{
+    background-color: rgb(250, 245, 245);
+    height: 9vh;
+    
+    position:pixed;
+    display: flex;
+
+   
+}
+#header h1{
+    /* padding: 10% 0 0 10%; */
+    margin-top: 3.5vh;
+    color:deeppink
+}
+#nav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3.5vh;
+    padding-left: 70%;
+    
+    
+}
+#nav p{
+    margin: 0 10px;
+}
+#content{
+    height:70vh;
+    background-image:url(foodpanda.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#content h1{
+    padding-left: 6%;
+    font-size: 2.5rem;
+    color:deeppink
+}
+#content_text{
+    padding:14% 0 0 0;
+}
+#content_search_bar{
+    background-color:white;
+    width:50%;
+    height:12%; 
+    padding-left:6%;
+    border-radius:10px;
+}
+#content_search_bar input{
+    
+    border-radius: 5px;
+    height: 75%;
+    width: 85%;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    
+}
+#content_search_bar button{
+    height: 75%;
+    width: 12%;
+    border-radius: 7px;
+    background-color: deeppink;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+#content_search_bar button:hover{
+    background-color: darkmagenta;
+}
+#heade{
+    background-color: rgb(250, 245, 245);
+    height: 9vh;
+    margin: 20px;
+    
+    position:pixed;
+  
+   
+}
+#main_content2{
+    height: 70vh;
+    background-image: white;
+    margin-top: 5%;
+    
+}
+#main_content2 h1{
+    padding-left: 6%;
+    font-size: 2.5rem;
+   
+}
+#main_content2_first_div{
+    height: 65vh;
+    background-image: url(home-vendor-bd.webp);
+    background-size: cover;
+    background-position: center;
+    margin-top: 5%;
+    /* position: relative;  */
+}
+#main_content2_second_div{
+    background-color:white;
+    padding-left: 6%;
+    width: 40%;
+    height: 40vh;
+    position: absolute;      /* Add this */
+    top: 140%;                /* Adjust as needed for overlap */
+    left: 6%;               /* Adjust as needed */
+    z-index: 2;
+    border-radius: 15px;              /* Ensure it appears above */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2); /* Optional: for effect */
+}
+#main_content2_second_div h2{
+    padding-top: 5%;
+    margin:0;
+    
+}
+#main_content2_second_div p{
+    padding-bottom: 4%;
+    font-size: 18px;
+    font-family: arial;
+    font-weight: 50;
+}
+#main_content2_second_div button{
+    height: 40px;
+    width: 100px;
+    border-radius: 7px;
+    background-color: deeppink;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
